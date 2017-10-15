@@ -6,3 +6,4 @@ Added an index on question_group to prevent duplicates in the ordering column, p
 
 (Distracted) Added trigger to question_group to add audit columns.  This was a test; probably want modified on more than created.
 
+Added question but not columns question_text, org_multi_select.  Included Unique constraint on sort_order.
