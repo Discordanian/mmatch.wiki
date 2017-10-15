@@ -1,9 +1,9 @@
 Created a new database MM_StL_UAT
 
-Will be adding in all tables in use.  
+Will be adding in all tables in use.  Leaving behind rows from Alan's earliest test set.
 
 Added an index on question_group to prevent duplicates in the ordering column, page_num
 
 (Distracted) Added trigger to question_group to add audit columns.  This was a test; probably want modified on more than created.
 
-Added question but not columns question_text, org_multi_select.  Included Unique constraint on sort_order.
+Added question but not columns question_text, org_multi_select.  Included Unique constraint on sort_order so that sort-order is unique within its group.
