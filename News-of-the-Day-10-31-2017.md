@@ -7,3 +7,7 @@ alter table app_user add UNIQUE key UI_app_user (email_verified)
 
 
 I am thinking I would rather explain a fail than get two of the same emails out there.
+
+ALSO:
+
+drop table CUSTOMER_SESSION
