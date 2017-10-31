@@ -11,3 +11,5 @@ I am thinking I would rather explain a fail than get two of the same emails out 
 ALSO:
 
 drop table CUSTOMER_SESSION
+
+PROMOTED Stored procedure selectNearbyOrgResponses to MMAZ for further testing.
