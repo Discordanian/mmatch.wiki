@@ -13,3 +13,5 @@ ALSO:
 drop table CUSTOMER_SESSION
 
 PROMOTED Stored procedure selectNearbyOrgResponses to MMAZ for further testing.
+
+Corrected join and order.
