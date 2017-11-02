@@ -5,3 +5,4 @@
 * Add logo
 * Add background image
 * migrate password self reset code
+* observe org active indicators on search results
