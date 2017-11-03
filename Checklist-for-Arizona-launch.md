@@ -1,7 +1,7 @@
 * Improve guidance text on search page (i.e. You may select up to 3 choices on each question)
 * set default search distance to 100 miles **Done**
 * Add more fields to JSON download, such as customer notice, mission statement, contact information **Done**
-* Show more fields on search & filter results, customer notice, mission statement, contact information
+* Show more fields on search & filter results, customer notice, mission statement, contact information  **Kurt TODO**
 * Add logo
 * Add background image **Done**
 * migrate password self reset code **Done**
