@@ -1,6 +1,6 @@
 Bob Notes as of 11/3 @ 5:30
 
-a) zip = 85001 @ 1 mi.  Select Arts in 1st question.  All eliminated; questionnaire disappears, remaining bar is solid yellow.  Hitting Back button is a workaround but no way to know that. **Does this happen to anyone else?  I can't repro --Kurt **
+a) zip = 85001 @ 1 mi.  Select Arts in 1st question.  All eliminated; questionnaire disappears, remaining bar is solid yellow.  Hitting Back button is a workaround but no way to know that. **Does this happen to anyone else?  I can't repro --Kurt**
 
 Y) Randomize order of organizations shown.
 
