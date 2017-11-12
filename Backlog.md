@@ -21,7 +21,7 @@ _Bob A_: It should be a modified version of the questions as, "Can you support o
 
 Q: how to do this without compromising privacy of users?
 
-_Bob A_: Provide only the text the customer provides to the organizations the customer selects.  Do not give the organizations the answers to the questions.
+_Bob A_: Provide only contact information the customer provides to the organizations the customer selects.  Do not give the organizations the answers to the questions. Do not store the customer contact information on database. Do cc the customer on any correspondence with the org.
 
 - Ask customer to let us see their selections for our research. Do not associate these answers to any customer identifiable information.  We could one-way hash the IP address to aid in separating unique visits.
 
