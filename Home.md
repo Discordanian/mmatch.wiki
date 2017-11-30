@@ -1,7 +1,5 @@
 PLEASE NOTE: THIS SITE IS NOT SECURE. POST ONLY WHAT YOU WOULD ALLOW REGRESSIVE READERS TO SEE.
 
-Using this space to record individual actions on the database to be both real-time and not fill your email box.
-
 There are currently 4 sites available:
 
 2 "production" sites:
