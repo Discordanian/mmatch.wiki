@@ -10,9 +10,9 @@ There are currently 4 sites available:
 Those 1st two are pointed to databases mmstl and mmaz, respectively.
 2 non prod sites:
 
-[https://mmdev.metricsystem.tech/login.php](https://mmdev.metricsystem.tech/login.php)
+[https://mmdev.movementmatch.org/login.php](https://mmdev.movementmatch.org/login.php)
  (pointed to mmdev db)
-[https://mmuat.metricsystem.tech/login.php](https://mmuat.metricsystem.tech/login.php)
+[https://mmuat.movementmatch.org/login.php](https://mmuat.movementmatch.org/login.php)
  (pointed to mmuat db)
 
 Attempting to use the http only sites will be forwarded to https automatically.
