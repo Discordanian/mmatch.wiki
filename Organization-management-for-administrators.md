@@ -12,3 +12,4 @@ If the user is not an administrator, no changes are proposed to how the organiza
 
 The proposed changes are pretty simple to do, but I just wanted to vet them before going forward. If someone thinks of a better way to accomplish the same functionality, please provide feedback.
 
+![Organization Management](https://mmuat.movementmatch.org/orgmanagement2.png)
