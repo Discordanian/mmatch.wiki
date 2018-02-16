@@ -1,3 +1,8 @@
+to Alan
+Would you consider changing the functionality at: https://stl.movementmatch.org/org.php?orgid=23 such that if the email address were changed, and the new email address existed, that it would change the "parent" of the org to the app_user of the new email address?
+
+**
+
 I was trying to think about how to implement this functionality. The requirement (to me) is that an administrator of the site, may want to edit an organization, and then switch the user that is associated to that organization, so it will show up for that user instead of for the administrator. I am betting we will need some sort of way to switch the user for an organization for a variety of reasons and use cases.
 
 In thinking about how to do this, I thought we would maybe add a drop down list to the top tab of the organization management page if the user is an administrator. The drop down would display the users set up on the site, allowing the administrator to switch the user from one person to another. (See the screen shot mockup at the bottom of this posting.)
